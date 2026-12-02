@@ -64,6 +64,9 @@ Co-founded and built a platform that keeps competitive gaming fair when players 
 - **Scientific Research Platform (SRP):** Co-founding a Scientific Research Platform bringing Good Laboratory Practice (GLP) compliance to agentic project oversight, featuring consent-gated local meeting capture (`Faster-Whisper`, `pyannote`, and `Gemma` via `Ollama` in `<0.5s` and `<5GB VRAM`, zero raw audio leaving the device).
 - **Arbiter: Proof Before Trust:** Agent harness in active development inside SRP (a work in progress). Every change gets a goal, a write boundary, and a test that must fail before it passes, recorded in a hash-linked, append-only ledger with automatic rollback on failed proof.
 
+#### 04 · [Ticket Desk](https://thisisluke.dev/ticket-desk/) · open source
+- **Governed AI agents, human approval:** Linear or Jira tickets become Claude Code sessions on my own computer, started only by an approver in Slack. 132 refusal rules no setting can switch off (no push, deploy, cloud CLI, network or ssh), ticket text handled as untrusted data, and shipping is always a person's press. 1,072 tests, zero runtime dependencies, MIT. [Interactive walkthrough](https://thisisluke.dev/ticket-desk/) · [code](https://github.com/This-is-Luke/ticket-desk-public).
+
 ---
 
 ### Tools & Foundations
