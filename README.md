@@ -19,7 +19,7 @@ Cape Town, South Africa (`UTC+2` · UK/EU & US East Coast overlap)
 - **Creative, 12 years:** Graphic design and photography. My photography diploma and thousands of hours in Adobe Creative Suite still influence how I present new technology to wider audiences.
 - **IT, 4 years and counting:** Quality assurance, then frontend, now platform engineering. Trained in MERN full-stack web development, graduating top of my class.
 - **AI and automation:** A deep understanding of safe, scoped and repeatable AI, integrating business problems with automation that augments existing procedures and people.
-- **Currently:** Building an augmented reality marketing platform for major digital branding agencies at Inner Reality, and co-founding SRP Clave, a secure recording platform with ringfenced agents for places cloud agents cannot go.
+- **Currently:** Working at Inner Reality on an augmented reality marketing platform for major digital branding agencies, and at SRP, as co-founder, on secure recording and ringfenced AI agents for places cloud agents cannot go.
 
 *(Commercial and production codebases live inside private organisation repositories across **Inner Reality**, **Good Game Anvil**, and **SRP** to protect client and platform IP.)*
 
@@ -59,14 +59,14 @@ Enterprise 3D, WebAR, and gamified brand campaign platform with native WhatsApp 
 
 Co-founded and built a platform that keeps competitive gaming fair when players compete from around the world. Pairs Discord clan registration, map vetoes, and scheduling alongside a web portal; vision and OCR scoreboard verification (`AWS Bedrock` and `Tesseract`) checked against deterministic rules with human review for uncertain reads; and strict tenant isolation and POPIA-aligned consent flows on AWS (`Lambda`, `HTTP API Gateway`, `TypeScript`, single-table `DynamoDB`).
 
-#### 03 · [SRP Clave](https://srp.chat) & Arbiter
+#### 03 · [SRP](https://srp.chat)
 **Co-Founder · Built with Daniel Pettifor · In Build**
 
-- **SRP Clave:** Co-founding SRP Clave, a private, local-first platform for secure recording and task delegation. SRP is the Secure Recording Platform, and Clave is its assistant. Speak a note or record a whole conversation, and Clave writes down what needs doing, each task quoting the exact words it came from. Your own tasks go straight onto your list. Anything for another person waits until you approve it. It runs on a computer you own: recordings and transcripts never leave it, and every step is recorded.
-- **Arbiter: Proof Before Trust:** Agent harness in active development inside SRP (a work in progress). Every change gets a goal, a write boundary, and a test that must fail before it passes, recorded in a hash-linked, append-only ledger with automatic rollback on failed proof.
+Co-founded SRP and work there, building secure recording and ringfenced AI agents for places cloud agents cannot go.
 
-#### 04 · [Ticket Desk](https://thisisluke.dev/ticket-desk/) · open source
-- **Governed AI agents, human approval:** Linear or Jira tickets become Claude Code sessions on my own computer, started only by an approver in Slack. Refusal rules no setting can switch off (no push, deploy, cloud CLI, network or ssh), ticket text handled as untrusted data, and shipping is always a person's press. Free and open source under MIT. [Interactive walkthrough](https://thisisluke.dev/ticket-desk/) · [code](https://github.com/This-is-Luke/ticket-desk-public).
+- **What SRP does:** SRP is the Secure Recording Platform. Say something once, in a quick note or a long meeting, and its assistant, SRP Clave, turns it into tasks with an owner, each carrying the exact words it came from. Nothing reaches another person until someone says yes, and the recordings never leave your own computer.
+- **Why it matters:** People get the help of AI on their most private conversations without sending a word of them to the cloud.
+- **Arbiter: Proof Before Trust:** SRP is also building Arbiter, which keeps AI agents inside limits set by people and makes them prove their work before anyone relies on it. It is a work in progress.
 
 ---
 
@@ -76,7 +76,7 @@ Co-founded and built a platform that keeps competitive gaming fair when players 
 - **Backend & Data:** Node.js, Python, TypeScript, REST APIs, OAuth 2.0, WebSockets, DynamoDB, Valkey, Lua, S3, OpenSearch.
 - **AWS & Infrastructure:** Lambda, API Gateway, CloudFront, Cognito, SES, EventBridge, CloudWatch, IAM, OpenTofu, Terraform.
 - **CI/CD & Testing:** GitHub Actions, Playwright, SeleniumBase, Vitest.
-- **AI & Agents:** AWS Bedrock, local AI nodes (Faster-Whisper, pyannote, Ollama), Arbiter agent harness, in build (goal contracts, write boundaries, hash linked ledger).
+- **AI & Agents:** AWS Bedrock, local AI models for speech and language, Arbiter agent harness, in build.
 
 #### Education
 
