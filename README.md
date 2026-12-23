@@ -1,24 +1,25 @@
 # Lukas Prinsloo (Luke)
 
-**Platform Engineer · Distributed Systems & Cloud Estates**
+**Platform Engineer, Hyperautomation**
 Cape Town, South Africa (`UTC+2` · UK/EU & US East Coast overlap)
 
-> **Engineering software to solve artificially generated problems.**
-> Owning complex work end to end, turning abstract problems into platforms that are consistent for users and flexible for admins. Built around systems reliability, delivery speed, and production ownership first, with governed multi-agent execution as the force multiplier underneath.
+> Owning complex work end to end, turning abstract problems into platforms that are consistent for users and flexible for admins.
 
 [**Portfolio & AI Agent (`thisisluke.dev`)**](https://thisisluke.dev) · [**Download CV (PDF)**](https://thisisluke.dev/Luke-Prinsloo-CV.pdf) · [**LinkedIn**](https://www.linkedin.com/in/this-is-luke-dot-dev/) · [**Good Game Anvil (`goodgameanvil.com`)**](https://goodgameanvil.com)
 
 ---
 
-### CTO Endorsement & Production Impact
+### CTO Endorsement
 
 > *"Nothing he has taken ownership of has needed chasing. Where many developers wait for direction, Luke identifies what needs to happen, takes responsibility for the outcome, and drives it to completion."*
 > **[Daniel Pettifor](https://www.linkedin.com/in/danielpettifor/)**, CTO & Principal Architect, Inner Reality (20 August 2026)
 
-- **Over 60% of production releases in a multi repo estate**
-- **Built scalable systems that can serve 200k users comfortably**
-- **3 roles, 2 promotions in 2 years at the same company** (Software QA Engineer, Jul 2023 to May 2024 · Frontend Engineer, Jun 2024 to Jun 2025 · Platform Engineer, Jun 2025 to Present)
-- **Commercial Gravity:** Production campaigns across F1 motorsport, betting, retail, banking, and FMCG underpinned **R2.4m in player deposits**, **over 6,650 leads**, and a **40% voucher redemption rate** on a national radio and AR campaign.
+### Background
+
+- **Creative, 12 years:** Graphic design and photography. My photography diploma and thousands of hours in Adobe Creative Suite still influence how I present new technology to wider audiences.
+- **IT, 4 years and counting:** Quality assurance, then frontend, now platform engineering. Trained in MERN full-stack web development, graduating top of my class.
+- **AI and automation:** A deep understanding of safe, scoped and repeatable AI, integrating business problems with automation that augments existing procedures and people.
+- **Currently:** Building an augmented reality marketing platform for major digital branding agencies at Inner Reality, and co-founding SRP Clave, a secure recording platform with ringfenced agents for places cloud agents cannot go.
 
 *(Commercial and production codebases live inside private organisation repositories across **Inner Reality**, **Good Game Anvil**, and **SRP** to protect client and platform IP.)*
 
@@ -26,7 +27,7 @@ Cape Town, South Africa (`UTC+2` · UK/EU & US East Coast overlap)
 
 ### How Delivery Works: Research, Architecture, Governed Execution
 
-In practice, **Responsibility as a Service (RaaS)** means answering for what reaches production. Velocity without boundaries creates context drift across repositories, silent regressions, and changes outrunning human verification. Delivery stays reliable when systems thinking leads and automation runs inside strict guardrails:
+Every project runs end to end: research and context design, architectural implementation, then agentic delivery with governance and audits. One rule sits under all of it: answer for what reaches production.
 
 ```mermaid
 flowchart LR
@@ -46,11 +47,11 @@ flowchart LR
 #### 01 · [Inner Reality](https://innereality.com)
 **Platform Engineer · Jul 2023 to Present · Direct to the CTO**
 
-Enterprise 3D, WebAR, and gamified brand campaign platform with native WhatsApp integration that passed a security audit, powering commercial campaigns across F1 motorsport, betting, retail, banking, and FMCG (**R2.4m in player deposits**, **over 6,650 leads**, and a **40% voucher redemption rate**).
+Enterprise 3D, WebAR, and gamified brand campaign platform with native WhatsApp integration that passed a security audit, powering commercial campaigns across F1 motorsport, betting, retail, banking, and FMCG.
 
 - **16-Day WebAR Vendor Rescue:** When the core WebAR vendor issued a three-day shutdown notice, built and shipped a zero-licensing-cost React, 8th Wall, and WebXR replacement from scratch in 16 days, keeping active enterprise client contracts live without interruption. Also helped take the four-step 3D Campaign Studio to production and built Inner Reality's automated Python, SeleniumBase, and Playwright test suite from nothing.
 - **Atomic Prize Allocation:** Designed and built round-based prize rationing using DynamoDB conditional transactions (`TransactWriteItems`) alongside Valkey and Lua leasing to prevent double-awards and over-allocation under burst traffic.
-- **Partner M2M API:** Built an OAuth 2.0 `client_credentials` partner ingress API for a Global Motorsport Partner (sized for bursts of 200k players) with per-campaign scope enforcement, atomic single-use launch-link burning (`410 Gone` replay protection), and native app or WhatsApp deep-link return flows.
+- **Partner M2M API:** Built an OAuth 2.0 `client_credentials` partner ingress API for a Global Motorsport Partner with per-campaign scope enforcement, atomic single-use launch-link burning (`410 Gone` replay protection), and native app or WhatsApp deep-link return flows.
 - **Fail-Closed Release Engineering:** Co-built a multi-account AWS and OpenTofu deployment estate with a fast dev component delta lane (Lane 1), immutable preprod-to-prod promotion (Lane 2), saved-plan enforcement, intent-based plan policies, and state-ownership collision detection.
 
 #### 02 · [Good Game Anvil](https://goodgameanvil.com)
@@ -58,14 +59,14 @@ Enterprise 3D, WebAR, and gamified brand campaign platform with native WhatsApp 
 
 Co-founded and built a platform that keeps competitive gaming fair when players compete from around the world. Pairs Discord clan registration, map vetoes, and scheduling alongside a web portal; vision and OCR scoreboard verification (`AWS Bedrock` and `Tesseract`) checked against deterministic rules with human review for uncertain reads; and strict tenant isolation and POPIA-aligned consent flows on AWS (`Lambda`, `HTTP API Gateway`, `TypeScript`, single-table `DynamoDB`).
 
-#### 03 · SRP (Scientific Research Platform) & Arbiter
+#### 03 · [SRP Clave](https://srp.chat) & Arbiter
 **Co-Founder · Built with Daniel Pettifor · In Build**
 
-- **Scientific Research Platform (SRP):** Co-founding a Scientific Research Platform bringing Good Laboratory Practice (GLP) compliance to agentic project oversight, featuring consent-gated local meeting capture (`Faster-Whisper`, `pyannote`, and `Gemma` via `Ollama` in `<0.5s` and `<5GB VRAM`, zero raw audio leaving the device).
+- **SRP Clave:** Co-founding SRP Clave, a private, local-first platform for secure recording and task delegation. SRP is the Secure Recording Platform, and Clave is its assistant. Speak a note or record a whole conversation, and Clave writes down what needs doing, each task quoting the exact words it came from. Your own tasks go straight onto your list. Anything for another person waits until you approve it. It runs on a computer you own: recordings and transcripts never leave it, and every step is recorded.
 - **Arbiter: Proof Before Trust:** Agent harness in active development inside SRP (a work in progress). Every change gets a goal, a write boundary, and a test that must fail before it passes, recorded in a hash-linked, append-only ledger with automatic rollback on failed proof.
 
 #### 04 · [Ticket Desk](https://thisisluke.dev/ticket-desk/) · open source
-- **Governed AI agents, human approval:** Linear or Jira tickets become Claude Code sessions on my own computer, started only by an approver in Slack. 132 refusal rules no setting can switch off (no push, deploy, cloud CLI, network or ssh), ticket text handled as untrusted data, and shipping is always a person's press. 1,072 tests, zero runtime dependencies, MIT. [Interactive walkthrough](https://thisisluke.dev/ticket-desk/) · [code](https://github.com/This-is-Luke/ticket-desk-public).
+- **Governed AI agents, human approval:** Linear or Jira tickets become Claude Code sessions on my own computer, started only by an approver in Slack. Refusal rules no setting can switch off (no push, deploy, cloud CLI, network or ssh), ticket text handled as untrusted data, and shipping is always a person's press. Free and open source under MIT. [Interactive walkthrough](https://thisisluke.dev/ticket-desk/) · [code](https://github.com/This-is-Luke/ticket-desk-public).
 
 ---
 
